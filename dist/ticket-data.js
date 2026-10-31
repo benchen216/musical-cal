@@ -236,14 +236,14 @@ window.STAGE_TICKETS = {
       }
     ],
     "bookingUrl": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q0282JK3",
-    "checkedAt": "2026-10-22",
+    "checkedAt": "2026-11-01",
     "sources": [
       {
         "label": "TixFun 官方售票、優惠與防颱公告",
         "url": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q0282JK3"
       }
     ],
-    "notes": "公告票價為NT$1,200／1,800／2,400；早鳥已結束，不代表現在沒有其他優惠。限16歲（含）以上入場，未滿18歲不得飲酒。未能確認官方社群最新動態，出發前請再查看售票頁及官方社群；不把條件式加開場當成已確認場次。"
+    "notes": "票價1,200／1,800／2,400元；早鳥已結束。一般優惠：同場同價4張9折、2張95折，最低1,200元票區不適用；會員資格另依官方。16歲以上入場，未滿18歲不得飲酒。現金購票防颱退票期限11/6，適用條件以公告為準。"
   },
   "opentix-2092573008203399169-2f04cee2": {
     "saleStatusText": "官方售票頁已公布；即時餘票未確認",
@@ -512,14 +512,14 @@ window.STAGE_TICKETS = {
       }
     ],
     "bookingUrl": "https://www.opentix.life/event/2067174521020350465",
-    "checkedAt": "2026-10-22",
+    "checkedAt": "2026-11-01",
     "sources": [
       {
         "label": "OPENTIX 官方節目與售票頁",
         "url": "https://www.opentix.life/event/2067174521020350465"
       }
     ],
-    "notes": "官方售票與異動公告優先；沒有確認的開賣時間或優惠條件保留未知，不提供即時餘票。"
+    "notes": "官方售票與異動公告優先；沒有確認的開賣時間或優惠條件保留未知，不提供即時餘票。 原10/24 14:30延期至11/1 19:30，原票有效；公告前購票且無法到場者可於11/7前依官方辦理全額退票。"
   },
   "opentix-2067174521020350465-53c9b7a4": {
     "saleStatusText": "已公告開賣日；即時餘票未確認",
@@ -868,13 +868,13 @@ window.STAGE_TICKETS = {
         "window": "2026/10/07 12:00–10/28 23:59",
         "discount": "88折",
         "conditions": "最低票區NT$1,200不適用；贈限量海報任一款，依官方領取規則。",
-        "status": "current",
+        "status": "expired",
         "startsAt": "2026-10-07T12:00:00+08:00",
         "endsAt": "2026-10-28T23:59:00+08:00"
       }
     ],
     "bookingUrl": "https://www.opentix.life/event/2100041290423484417",
-    "checkedAt": "2026-10-23",
+    "checkedAt": "2026-11-01",
     "sources": [
       {
         "label": "OPENTIX官方節目與折扣",
@@ -1025,5 +1025,262 @@ window.STAGE_TICKETS = {
       }
     ],
     "notes": "票價NT$500、1,000、1,500、2,000、2,500、3,000。未確認早鳥；身心障礙與必要陪同者一名5折，須憑證並同時入場。"
+  },
+  "opentix-2108877040990183425-taipei": {
+    "saleStatusText": "官方售票頁已公布",
+    "onSaleAt": null,
+    "onSaleText": "官方頁面已有售票資訊；首次一般公開啟售時刻未獨立確認。",
+    "earlyBird": [
+      {
+        "label": "早鳥票",
+        "window": "起始時刻未確認；至2026/10/28 23:59",
+        "discount": "8折",
+        "conditions": "官方未列最低票區排除；以實際售票方案為準。",
+        "status": "expired",
+        "endsAt": "2026-10-28T23:59:00+08:00"
+      }
+    ],
+    "bookingUrl": "https://www.opentix.life/event/2108877040990183425",
+    "checkedAt": "2026-11-01",
+    "sources": [
+      {
+        "label": "OPENTIX 官方售票與折扣公告",
+        "url": "https://www.opentix.life/event/2108877040990183425"
+      }
+    ],
+    "notes": "票價800–2,500元。結構化validFrom為10/21 16:00，不逕當全面啟售。"
+  },
+  "opentix-2112120461844869121-taipei": {
+    "saleStatusText": "官方售票頁已公布",
+    "onSaleAt": null,
+    "onSaleText": "官方頁面已有售票資訊；首次一般公開啟售時刻未獨立確認。",
+    "earlyBird": [
+      {
+        "label": "早鳥優惠",
+        "window": "即日起至2026/11/15；起始及截止時刻未載明",
+        "discount": "8折",
+        "conditions": "官方未另列早鳥資格限制。",
+        "status": "current",
+        "endsAt": null,
+        "endsOn": "2026-11-15"
+      }
+    ],
+    "bookingUrl": "https://www.opentix.life/event/2112120461844869121",
+    "checkedAt": "2026-11-01",
+    "sources": [
+      {
+        "label": "OPENTIX 官方售票與折扣公告",
+        "url": "https://www.opentix.life/event/2112120461844869121"
+      }
+    ],
+    "notes": "票價800元。結構化validFrom為10/23 12:00，正文未獨立確認全面啟售；早鳥截止僅寫11/15，不假設23:59。"
+  },
+  "ntt-reading-2026-zhongkui": {
+    "saleStatusText": "官方售票頁已公布",
+    "onSaleAt": "2026-10-01T12:00:00+08:00",
+    "onSaleText": "10/1中午12:00起Accupass線上購票。",
+    "earlyBird": [],
+    "bookingUrl": "https://npacntt.tw/n05WVjUv",
+    "checkedAt": "2026-11-01",
+    "sources": [
+      {
+        "label": "臺中國家歌劇院",
+        "url": "https://www.npac-ntt.org/program/events/c-ptZQdsCfLUA"
+      }
+    ],
+    "notes": "票價：200元／場。即時餘票未核。NTT+人才培育第一階段讀劇，非完整舞台製作；約100分鐘含讀劇及座談，無中場，建議7歲以上；僅Accupass線上購票、不售現場票。"
+  },
+  "ntt-reading-2026-doll": {
+    "saleStatusText": "官方售票頁已公布",
+    "onSaleAt": "2026-10-01T12:00:00+08:00",
+    "onSaleText": "10/1中午12:00起Accupass線上購票。",
+    "earlyBird": [],
+    "bookingUrl": "https://npacntt.tw/n05WVjUv",
+    "checkedAt": "2026-11-01",
+    "sources": [
+      {
+        "label": "臺中國家歌劇院",
+        "url": "https://www.npac-ntt.org/program/events/c-ptZQdsCfLUA"
+      }
+    ],
+    "notes": "票價：200元／場。即時餘票未核。NTT+人才培育第一階段讀劇，非完整舞台製作；約100分鐘含讀劇及座談，無中場，建議7歲以上；僅Accupass線上購票、不售現場票。"
+  },
+  "ntt-reading-2026-matchmaker": {
+    "saleStatusText": "官方售票頁已公布",
+    "onSaleAt": "2026-10-01T12:00:00+08:00",
+    "onSaleText": "10/1中午12:00起Accupass線上購票。",
+    "earlyBird": [],
+    "bookingUrl": "https://npacntt.tw/n05WVjUv",
+    "checkedAt": "2026-11-01",
+    "sources": [
+      {
+        "label": "臺中國家歌劇院",
+        "url": "https://www.npac-ntt.org/program/events/c-ptZQdsCfLUA"
+      }
+    ],
+    "notes": "票價：200元／場。即時餘票未核。NTT+人才培育第一階段讀劇，非完整舞台製作；約100分鐘含讀劇及座談，無中場，建議7歲以上；僅Accupass線上購票、不售現場票。"
+  },
+  "ntt-reading-2026-senior": {
+    "saleStatusText": "官方售票頁已公布",
+    "onSaleAt": "2026-10-01T12:00:00+08:00",
+    "onSaleText": "10/1中午12:00起Accupass線上購票。",
+    "earlyBird": [],
+    "bookingUrl": "https://npacntt.tw/n05WVjUv",
+    "checkedAt": "2026-11-01",
+    "sources": [
+      {
+        "label": "臺中國家歌劇院",
+        "url": "https://www.npac-ntt.org/program/events/c-ptZQdsCfLUA"
+      }
+    ],
+    "notes": "票價：200元／場。即時餘票未核。NTT+人才培育第一階段讀劇，非完整舞台製作；約100分鐘含讀劇及座談，無中場，建議7歲以上；僅Accupass線上購票、不售現場票。"
+  },
+  "ntt-reading-2026-midnight": {
+    "saleStatusText": "官方售票頁已公布",
+    "onSaleAt": "2026-10-01T12:00:00+08:00",
+    "onSaleText": "10/1中午12:00起Accupass線上購票。",
+    "earlyBird": [],
+    "bookingUrl": "https://npacntt.tw/n05WVjUv",
+    "checkedAt": "2026-11-01",
+    "sources": [
+      {
+        "label": "臺中國家歌劇院",
+        "url": "https://www.npac-ntt.org/program/events/c-ptZQdsCfLUA"
+      }
+    ],
+    "notes": "票價：200元／場。即時餘票未核。NTT+人才培育第一階段讀劇，非完整舞台製作；約100分鐘含讀劇及座談，無中場，建議7歲以上；僅Accupass線上購票、不售現場票。"
+  },
+  "opentix-2080134872605343745": {
+    "saleStatusText": "官方售票頁已公布",
+    "onSaleAt": null,
+    "onSaleText": "一般票首次開賣時間未核；不以結構化資料的會員優先購起日替代。",
+    "earlyBird": [
+      {
+        "label": "早鳥優惠",
+        "window": "官方寫「於8/24前」；開始及截止時分未載",
+        "discount": "9折",
+        "conditions": "藝文贊助席不適用（身障票例外）。",
+        "status": "expired"
+      }
+    ],
+    "bookingUrl": "https://www.opentix.life/event/2080134872605343745",
+    "checkedAt": "2026-11-01",
+    "sources": [
+      {
+        "label": "OPENTIX官方節目頁",
+        "url": "https://www.opentix.life/event/2080134872605343745"
+      }
+    ],
+    "notes": "票價：400–1200元。即時餘票未核。建議10歲以上；120分鐘，中場20分鐘；台語、客語、日語演出，華文字幕。此版本不同於4月讀劇。"
+  },
+  "opentix-2091822012383260673": {
+    "saleStatusText": "官方售票頁已公布",
+    "onSaleAt": null,
+    "onSaleText": "一般票首次開賣時間未核；不以結構化資料的會員優先購起日替代。",
+    "earlyBird": [
+      {
+        "label": "早鳥優惠",
+        "window": "官方寫「10/10前」；開始及截止時分未載",
+        "discount": "7折",
+        "conditions": "不得併用。",
+        "status": "expired"
+      }
+    ],
+    "bookingUrl": "https://www.opentix.life/event/2091822012383260673",
+    "checkedAt": "2026-11-01",
+    "sources": [
+      {
+        "label": "OPENTIX官方節目頁",
+        "url": "https://www.opentix.life/event/2091822012383260673"
+      }
+    ],
+    "notes": "票價：300–500元。即時餘票未核。約80分鐘，無中場；錄影場。"
+  },
+  "opentix-2078014126655860736": {
+    "saleStatusText": "官方售票頁已公布",
+    "onSaleAt": null,
+    "onSaleText": "一般票首次開賣時間未核；不以結構化資料的會員優先購起日替代。",
+    "earlyBird": [
+      {
+        "label": "早鳥優惠",
+        "window": "2026/7/27 14:00–7/31 13:59",
+        "discount": "75折",
+        "conditions": "屏東藝遊卡會員，限4張。",
+        "status": "expired",
+        "endsAt": "2026-07-31T13:59:00+08:00"
+      }
+    ],
+    "bookingUrl": "https://www.opentix.life/event/2078014126655860736",
+    "checkedAt": "2026-11-01",
+    "sources": [
+      {
+        "label": "OPENTIX官方節目頁",
+        "url": "https://www.opentix.life/event/2078014126655860736"
+      }
+    ],
+    "notes": "票價：300–800元。即時餘票未核。約120分鐘，中場10分鐘；7/31 14:00起南風音樂節任選2檔以上套票75折，不是早鳥。"
+  },
+  "opentix-2108153136375832577": {
+    "saleStatusText": "官方售票頁已公布",
+    "onSaleAt": null,
+    "onSaleText": "一般票首次開賣時間未核；不以結構化資料的會員優先購起日替代。",
+    "earlyBird": [],
+    "bookingUrl": "https://www.opentix.life/event/2108153136375832577",
+    "checkedAt": "2026-11-01",
+    "sources": [
+      {
+        "label": "OPENTIX官方節目頁",
+        "url": "https://www.opentix.life/event/2108153136375832577"
+      }
+    ],
+    "notes": "票價：500–1000元。即時餘票未核。官方文字長度150分鐘含中場，與JSON-LD結束時間推算90分鐘不一致，未填結束時間。藝遊卡75折每場限4張；屏東縣民／工作者及學生85折，入場須證件；青年席需文化幣至少100點且限量。"
+  },
+  "opentix-2073011844495765504": {
+    "saleStatusText": "官方售票頁已公布",
+    "onSaleAt": null,
+    "onSaleText": "一般票首次開賣時間未核；不以結構化資料的會員優先購起日替代。",
+    "earlyBird": [
+      {
+        "label": "早鳥優惠",
+        "window": "2026/7/7 12:00–7/12 23:59",
+        "discount": "75折",
+        "conditions": "藝遊卡會員每場限4張。",
+        "status": "expired",
+        "endsAt": "2026-07-12T23:59:00+08:00"
+      }
+    ],
+    "bookingUrl": "https://www.opentix.life/event/2073011844495765504",
+    "checkedAt": "2026-11-01",
+    "sources": [
+      {
+        "label": "OPENTIX官方節目頁",
+        "url": "https://www.opentix.life/event/2073011844495765504"
+      }
+    ],
+    "notes": "票價：400–1200元。即時餘票未核。約135分鐘含15分鐘中場；建議7歲以上。"
+  },
+  "opentix-2078001512166543361": {
+    "saleStatusText": "官方售票頁已公布",
+    "onSaleAt": null,
+    "onSaleText": "一般票首次開賣時間未核；不以結構化資料的會員優先購起日替代。",
+    "earlyBird": [
+      {
+        "label": "早鳥優惠",
+        "window": "2026/7/27 14:00–7/31 13:59",
+        "discount": "75折",
+        "conditions": "屏東藝遊卡會員，限4張。",
+        "status": "expired",
+        "endsAt": "2026-07-31T13:59:00+08:00"
+      }
+    ],
+    "bookingUrl": "https://www.opentix.life/event/2078001512166543361",
+    "checkedAt": "2026-11-01",
+    "sources": [
+      {
+        "label": "OPENTIX官方節目頁",
+        "url": "https://www.opentix.life/event/2078001512166543361"
+      }
+    ],
+    "notes": "票價：500元。即時餘票未核。本次為全本音樂劇，非2023讀劇；官方文字85分鐘無中場，與JSON-LD結束時間推算120分鐘不一致，未填結束時間。建議6歲以上。"
   }
 };

@@ -1,7 +1,7 @@
 window.STAGE_DATA = {
-  "checkedAt": "2026-10-23",
+  "checkedAt": "2026-11-01",
   "start": "2026-10-22",
-  "end": "2027-01-22",
+  "end": "2027-01-31",
   "productions": [
     {
       "id": "home-run-2026-0",
@@ -333,8 +333,8 @@ window.STAGE_DATA = {
       "city": "臺北市",
       "region": "north",
       "venue": "濕地 venue B1",
-      "checkedAt": "2026-10-23",
-      "notes": "原定場次仍列於官方售票頁；10/23最終天候公告尚未核得，出發前請查主辦最新公告。10/25 12:00為防颱條件式備案，未確認，未列入日曆。",
+      "checkedAt": "2026-11-01",
+      "notes": "官方防颱公告確認10/24 16:00、20:00照常，另明列10/25 20:00加開場。10/25 12:00仍僅條件式備案，未列入日曆。受公告影響之現金購票退票申請須於11/6前寄出，資格依原公告。限16歲以上；B1僅樓梯，無電梯與無障礙動線。",
       "sessions": [
         {
           "date": "2026-10-23",
@@ -351,6 +351,10 @@ window.STAGE_DATA = {
         {
           "date": "2026-10-25",
           "time": "16:00"
+        },
+        {
+          "date": "2026-10-25",
+          "time": "20:00"
         },
         {
           "date": "2026-10-28",
@@ -378,8 +382,8 @@ window.STAGE_DATA = {
         }
       ],
       "unknowns": [
-        "10/23最終天候公告未核得",
-        "即時餘票未確認"
+        "即時餘票未確認",
+        "未遍歷官方社群全部後續公告"
       ]
     },
     {
@@ -835,13 +839,9 @@ window.STAGE_DATA = {
       "city": "臺北市",
       "region": "north",
       "venue": "臺北市藝文推廣處城市舞台",
-      "checkedAt": "2026-10-22",
-      "notes": "",
+      "checkedAt": "2026-11-01",
+      "notes": "2026/10/23官方公告：原10/24 14:30因薔琵颱風延期至11/1 19:30原場地演出，原票有效；公告前購票且無法到場者可於11/7前辦理全額退票。其餘日期依原資料保留，未因當前售票頁不再列過去場次而推定取消。",
       "sessions": [
-        {
-          "date": "2026-10-24",
-          "time": "14:30"
-        },
         {
           "date": "2026-10-25",
           "time": "14:30"
@@ -861,6 +861,10 @@ window.STAGE_DATA = {
         {
           "date": "2026-11-01",
           "time": "14:30"
+        },
+        {
+          "date": "2026-11-01",
+          "time": "19:30"
         }
       ]
     },
@@ -1466,12 +1470,40 @@ window.STAGE_DATA = {
       "city": "臺北市",
       "region": "north",
       "venue": "D.D.Box 劇場（Date Day Box）",
-      "checkedAt": "2026-10-23",
-      "notes": "建議12歲以上；6–12歲由家長陪同。本場同步錄影；窗口僅收錄1/22，其後場次請查官方頁。",
+      "checkedAt": "2026-11-01",
+      "notes": "本窗口收錄全8場。早鳥已於2026/10/28 23:59結束。",
       "sessions": [
         {
           "date": "2027-01-22",
           "time": "19:30"
+        },
+        {
+          "date": "2027-01-23",
+          "time": "14:30"
+        },
+        {
+          "date": "2027-01-23",
+          "time": "19:30"
+        },
+        {
+          "date": "2027-01-24",
+          "time": "14:30"
+        },
+        {
+          "date": "2027-01-28",
+          "time": "19:30"
+        },
+        {
+          "date": "2027-01-29",
+          "time": "19:30"
+        },
+        {
+          "date": "2027-01-30",
+          "time": "14:30"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "14:30"
         }
       ],
       "verificationMethod": "官方節目文字與Event結構化逐場資料交叉核對",
@@ -1678,6 +1710,392 @@ window.STAGE_DATA = {
         "首次開賣時刻",
         "早鳥方案",
         "即時餘票"
+      ]
+    },
+    {
+      "id": "opentix-2108877040990183425-taipei",
+      "productionId": "opentix-2108877040990183425",
+      "title": "腳不落地的孩子",
+      "subtitle": "原創馬戲音樂劇《腳不落地的孩子》",
+      "category": "原創音樂劇",
+      "summary": "學習綢吊的小宇在科學競賽與家族期待之間尋找方向；天馬戲以歌唱、戲劇與高空馬戲描繪親子衝突與自我探索。",
+      "ticketUrl": "https://www.opentix.life/event/2108877040990183425",
+      "sourceUrl": "https://www.opentix.life/event/2108877040990183425",
+      "sourceName": "OPENTIX",
+      "city": "臺北市",
+      "region": "north",
+      "venue": "臺北表演藝術中心 藍盒子",
+      "checkedAt": "2026-11-01",
+      "notes": "官方公開HTML逐場Event結構化資料核對；非以日期範圍推算。原創馬戲音樂劇。",
+      "sessions": [
+        {
+          "date": "2026-12-24",
+          "time": "19:30"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "19:30"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "10:30"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "15:00"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "10:30"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "15:00"
+        }
+      ],
+      "verificationMethod": "OPENTIX官方頁正文與逐場JSON-LD Event",
+      "unknowns": [
+        "首次一般公開啟售時刻未獨立確認"
+      ]
+    },
+    {
+      "id": "opentix-2112120461844869121-taipei",
+      "productionId": "opentix-2112120461844869121",
+      "title": "富都青年",
+      "subtitle": "大可創藝《富都青年》音樂劇讀劇版",
+      "category": "讀劇音樂會",
+      "summary": "改編電影，透過手語與音樂的聽聾共演描寫都市邊緣群體的相伴；本次為開發階段讀劇，演後有座談。",
+      "ticketUrl": "https://www.opentix.life/event/2112120461844869121",
+      "sourceUrl": "https://www.opentix.life/event/2112120461844869121",
+      "sourceName": "OPENTIX",
+      "city": "臺北市",
+      "region": "north",
+      "venue": "臺灣戲曲中心小舞台",
+      "checkedAt": "2026-11-01",
+      "notes": "官方公開HTML逐場Event結構化資料核對；非以日期範圍推算。讀劇版，非完整正式製作。",
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "time": "19:30"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "14:30"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "19:30"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "14:30"
+        }
+      ],
+      "verificationMethod": "OPENTIX官方頁正文與逐場JSON-LD Event",
+      "unknowns": [
+        "首次一般公開啟售時刻未獨立確認"
+      ]
+    },
+    {
+      "id": "ntt-reading-2026-zhongkui",
+      "productionId": "ntt-reading-2026-zhongkui",
+      "title": "鍾馗",
+      "subtitle": "鍾馗",
+      "category": "音樂劇讀劇演出",
+      "summary": "鍾馗在捉鬼任務中誤殺女孩，試圖改寫命運。",
+      "city": "臺中市",
+      "region": "central",
+      "venue": "臺中國家歌劇院 角落沙龍",
+      "sourceUrl": "https://www.npac-ntt.org/program/events/c-ptZQdsCfLUA",
+      "ticketUrl": "https://npacntt.tw/n05WVjUv",
+      "sourceName": "臺中國家歌劇院",
+      "checkedAt": "2026-11-01",
+      "verificationMethod": "官方節目文字及逐場資料（OPENTIX Event JSON-LD／NTT逐場文字）交叉核對",
+      "notes": "NTT+人才培育第一階段讀劇，非完整舞台製作；約100分鐘含讀劇及座談，無中場，建議7歲以上；僅Accupass線上購票、不售現場票。",
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "time": "13:00"
+        }
+      ],
+      "unknowns": [
+        "即時餘票未核"
+      ]
+    },
+    {
+      "id": "ntt-reading-2026-doll",
+      "productionId": "ntt-reading-2026-doll",
+      "title": "偶心謎譚",
+      "subtitle": "偶心謎譚",
+      "category": "音樂劇讀劇演出",
+      "summary": "人偶少女與工匠的羈絆，逐漸暴露愛與依附的界線。",
+      "city": "臺中市",
+      "region": "central",
+      "venue": "臺中國家歌劇院 角落沙龍",
+      "sourceUrl": "https://www.npac-ntt.org/program/events/c-ptZQdsCfLUA",
+      "ticketUrl": "https://npacntt.tw/n05WVjUv",
+      "sourceName": "臺中國家歌劇院",
+      "checkedAt": "2026-11-01",
+      "verificationMethod": "官方節目文字及逐場資料（OPENTIX Event JSON-LD／NTT逐場文字）交叉核對",
+      "notes": "NTT+人才培育第一階段讀劇，非完整舞台製作；約100分鐘含讀劇及座談，無中場，建議7歲以上；僅Accupass線上購票、不售現場票。",
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "time": "16:00"
+        }
+      ],
+      "unknowns": [
+        "即時餘票未核"
+      ]
+    },
+    {
+      "id": "ntt-reading-2026-matchmaker",
+      "productionId": "ntt-reading-2026-matchmaker",
+      "title": "如果30歲還是單身，似乎只能放火燒月老",
+      "subtitle": "如果30歲還是單身，似乎只能放火燒月老",
+      "category": "音樂劇讀劇演出",
+      "summary": "兩名求愛不得的人交換靈魂，被迫合作面對彼此人生。",
+      "city": "臺中市",
+      "region": "central",
+      "venue": "臺中國家歌劇院 角落沙龍",
+      "sourceUrl": "https://www.npac-ntt.org/program/events/c-ptZQdsCfLUA",
+      "ticketUrl": "https://npacntt.tw/n05WVjUv",
+      "sourceName": "臺中國家歌劇院",
+      "checkedAt": "2026-11-01",
+      "verificationMethod": "官方節目文字及逐場資料（OPENTIX Event JSON-LD／NTT逐場文字）交叉核對",
+      "notes": "NTT+人才培育第一階段讀劇，非完整舞台製作；約100分鐘含讀劇及座談，無中場，建議7歲以上；僅Accupass線上購票、不售現場票。",
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "time": "19:30"
+        }
+      ],
+      "unknowns": [
+        "即時餘票未核"
+      ]
+    },
+    {
+      "id": "ntt-reading-2026-senior",
+      "productionId": "ntt-reading-2026-senior",
+      "title": "學姊，我得了想你的病",
+      "subtitle": "學姊，我得了想你的病",
+      "category": "音樂劇讀劇演出",
+      "summary": "醫生與昔日學妹重逢，在愛情與專業界線之間尋找位置。",
+      "city": "臺中市",
+      "region": "central",
+      "venue": "臺中國家歌劇院 角落沙龍",
+      "sourceUrl": "https://www.npac-ntt.org/program/events/c-ptZQdsCfLUA",
+      "ticketUrl": "https://npacntt.tw/n05WVjUv",
+      "sourceName": "臺中國家歌劇院",
+      "checkedAt": "2026-11-01",
+      "verificationMethod": "官方節目文字及逐場資料（OPENTIX Event JSON-LD／NTT逐場文字）交叉核對",
+      "notes": "NTT+人才培育第一階段讀劇，非完整舞台製作；約100分鐘含讀劇及座談，無中場，建議7歲以上；僅Accupass線上購票、不售現場票。",
+      "sessions": [
+        {
+          "date": "2026-12-13",
+          "time": "13:00"
+        }
+      ],
+      "unknowns": [
+        "即時餘票未核"
+      ]
+    },
+    {
+      "id": "ntt-reading-2026-midnight",
+      "productionId": "ntt-reading-2026-midnight",
+      "title": "夜半鐘聲",
+      "subtitle": "夜半鐘聲",
+      "category": "音樂劇讀劇演出",
+      "summary": "戰爭逼近時，代理總統面對政治責任、家庭與自身情感的拉扯。",
+      "city": "臺中市",
+      "region": "central",
+      "venue": "臺中國家歌劇院 角落沙龍",
+      "sourceUrl": "https://www.npac-ntt.org/program/events/c-ptZQdsCfLUA",
+      "ticketUrl": "https://npacntt.tw/n05WVjUv",
+      "sourceName": "臺中國家歌劇院",
+      "checkedAt": "2026-11-01",
+      "verificationMethod": "官方節目文字及逐場資料（OPENTIX Event JSON-LD／NTT逐場文字）交叉核對",
+      "notes": "NTT+人才培育第一階段讀劇，非完整舞台製作；約100分鐘含讀劇及座談，無中場，建議7歲以上；僅Accupass線上購票、不售現場票。",
+      "sessions": [
+        {
+          "date": "2026-12-13",
+          "time": "16:00"
+        }
+      ],
+      "unknowns": [
+        "即時餘票未核"
+      ]
+    },
+    {
+      "id": "opentix-2080134872605343745",
+      "productionId": "opentix-2080134872605343745",
+      "title": "無聲の海腳間仔",
+      "subtitle": "無聲の海腳間仔",
+      "category": "原創歷史音樂劇",
+      "summary": "以1943年高雄湊町為背景，描寫戰爭陰影下失根者的相遇與互相扶持。",
+      "city": "高雄市",
+      "region": "south",
+      "venue": "高雄中山堂劇場",
+      "sourceUrl": "https://www.opentix.life/event/2080134872605343745",
+      "ticketUrl": "https://www.opentix.life/event/2080134872605343745",
+      "sourceName": "OPENTIX官方節目頁",
+      "checkedAt": "2026-11-01",
+      "verificationMethod": "官方節目文字及逐場資料（OPENTIX Event JSON-LD／NTT逐場文字）交叉核對",
+      "notes": "建議10歲以上；120分鐘，中場20分鐘；台語、客語、日語演出，華文字幕。此版本不同於4月讀劇。",
+      "sessions": [
+        {
+          "date": "2026-11-01",
+          "time": "14:30"
+        }
+      ],
+      "unknowns": [
+        "即時餘票未核"
+      ]
+    },
+    {
+      "id": "opentix-2091822012383260673",
+      "productionId": "opentix-2091822012383260673",
+      "title": "盤花仙境大冒險",
+      "subtitle": "盤花仙境大冒險",
+      "category": "親子音樂劇",
+      "summary": "女孩喜妹前往神秘島嶼尋親，以原創客語童謠及肢體演出呈現客家文化。",
+      "city": "屏東縣",
+      "region": "south",
+      "venue": "屏東藝術館",
+      "sourceUrl": "https://www.opentix.life/event/2091822012383260673",
+      "ticketUrl": "https://www.opentix.life/event/2091822012383260673",
+      "sourceName": "OPENTIX官方節目頁",
+      "checkedAt": "2026-11-01",
+      "verificationMethod": "官方節目文字及逐場資料（OPENTIX Event JSON-LD／NTT逐場文字）交叉核對",
+      "notes": "約80分鐘，無中場；錄影場。",
+      "sessions": [
+        {
+          "date": "2026-11-07",
+          "time": "19:30"
+        }
+      ],
+      "unknowns": [
+        "即時餘票未核"
+      ]
+    },
+    {
+      "id": "opentix-2078014126655860736",
+      "productionId": "opentix-2078014126655860736",
+      "title": "漂浪半島",
+      "subtitle": "漂浪半島",
+      "category": "原創民謠搖滾音樂劇",
+      "summary": "失聲歌手被月琴帶回1996年，與渴望離開恆春的女孩相遇；結合民謠、搖滾及現場樂團。",
+      "city": "屏東縣",
+      "region": "south",
+      "venue": "恆春文化中心劇場館表演廳",
+      "sourceUrl": "https://www.opentix.life/event/2078014126655860736",
+      "ticketUrl": "https://www.opentix.life/event/2078014126655860736",
+      "sourceName": "OPENTIX官方節目頁",
+      "checkedAt": "2026-11-01",
+      "verificationMethod": "官方節目文字及逐場資料（OPENTIX Event JSON-LD／NTT逐場文字）交叉核對",
+      "notes": "約120分鐘，中場10分鐘；7/31 14:00起南風音樂節任選2檔以上套票75折，不是早鳥。",
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "time": "14:30"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "14:30"
+        }
+      ],
+      "unknowns": [
+        "即時餘票未核"
+      ]
+    },
+    {
+      "id": "opentix-2108153136375832577",
+      "productionId": "opentix-2108153136375832577",
+      "title": "婚，了頭的那一天",
+      "subtitle": "婚，了頭的那一天",
+      "category": "原創原住民音樂劇",
+      "summary": "一對新人準備返鄉舉辦部落婚禮，也牽動朋友在愛情、家庭與自我選擇間的衝突。",
+      "city": "屏東縣",
+      "region": "south",
+      "venue": "屏東藝術館",
+      "sourceUrl": "https://www.opentix.life/event/2108153136375832577",
+      "ticketUrl": "https://www.opentix.life/event/2108153136375832577",
+      "sourceName": "OPENTIX官方節目頁",
+      "checkedAt": "2026-11-01",
+      "verificationMethod": "官方節目文字及逐場資料（OPENTIX Event JSON-LD／NTT逐場文字）交叉核對",
+      "notes": "官方文字長度150分鐘含中場，與JSON-LD結束時間推算90分鐘不一致，未填結束時間。藝遊卡75折每場限4張；屏東縣民／工作者及學生85折，入場須證件；青年席需文化幣至少100點且限量。",
+      "sessions": [
+        {
+          "date": "2027-01-30",
+          "time": "19:30"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "14:30"
+        }
+      ],
+      "unknowns": [
+        "即時餘票未核"
+      ]
+    },
+    {
+      "id": "opentix-2073011844495765504",
+      "productionId": "opentix-2073011844495765504",
+      "title": "《海角七號》造夢者",
+      "subtitle": "【2026聲浪藝術節】《海角七號》造夢者",
+      "category": "音樂劇",
+      "summary": "以電影《海角七號》的幕後拍攝過程為題，呈現創作者在困境中實現夢想的故事。",
+      "city": "屏東縣",
+      "region": "south",
+      "venue": "恆春文化中心劇場館表演廳",
+      "sourceUrl": "https://www.opentix.life/event/2073011844495765504",
+      "ticketUrl": "https://www.opentix.life/event/2073011844495765504",
+      "sourceName": "OPENTIX官方節目頁",
+      "checkedAt": "2026-11-01",
+      "verificationMethod": "官方節目文字及逐場資料（OPENTIX Event JSON-LD／NTT逐場文字）交叉核對",
+      "notes": "約135分鐘含15分鐘中場；建議7歲以上。",
+      "sessions": [
+        {
+          "date": "2026-11-07",
+          "time": "19:30"
+        },
+        {
+          "date": "2026-11-08",
+          "time": "14:00"
+        }
+      ],
+      "unknowns": [
+        "即時餘票未核"
+      ]
+    },
+    {
+      "id": "opentix-2078001512166543361",
+      "productionId": "opentix-2078001512166543361",
+      "title": "當亞斯遇見人魚",
+      "subtitle": "當亞斯遇見人魚",
+      "category": "音樂劇",
+      "summary": "足不出戶的男孩遇見直播女孩；當她停止直播，他必須面對踏出家門的挑戰。",
+      "city": "屏東縣",
+      "region": "south",
+      "venue": "屏東演藝廳實驗劇場",
+      "sourceUrl": "https://www.opentix.life/event/2078001512166543361",
+      "ticketUrl": "https://www.opentix.life/event/2078001512166543361",
+      "sourceName": "OPENTIX官方節目頁",
+      "checkedAt": "2026-11-01",
+      "verificationMethod": "官方節目文字及逐場資料（OPENTIX Event JSON-LD／NTT逐場文字）交叉核對",
+      "notes": "本次為全本音樂劇，非2023讀劇；官方文字85分鐘無中場，與JSON-LD結束時間推算120分鐘不一致，未填結束時間。建議6歲以上。",
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "time": "14:30"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "14:30"
+        }
+      ],
+      "unknowns": [
+        "即時餘票未核"
       ]
     }
   ]

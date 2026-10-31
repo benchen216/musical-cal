@@ -6,7 +6,7 @@ for(const city of new Set(data.productions.map(p=>p.city)))assert.equal(M.sessio
 assert.equal(M.sessions(data,{query:'__nothing_matches_this__'}).length,0);assert.equal(M.taipeiToday(new Date('2026-10-22T16:30:00Z')),'2026-10-23');assert.equal(M.taipeiToday(new Date('2026-10-22T15:30:00Z')),'2026-10-22');assert.equal(M.monthCells(2026,9).filter(c=>c.inMonth).length,31);assert.equal(M.monthCells(2027,0).filter(c=>c.inMonth).length,31);assert.equal(M.monthCells(2026,9)[0].key,'2026-09-27');
 for(const p of data.productions){for(const field of ['id','productionId','title','city','venue','summary','sourceUrl','ticketUrl'])assert.ok(p[field],`${p.id}: ${field}`);assert.ok(['north','central','south'].includes(p.region));assert.equal(new URL(p.sourceUrl).protocol,'https:');assert.equal(new URL(p.ticketUrl).protocol,'https:');assert.ok(p.sessions.length);const seen=new Set();for(const s of p.sessions){assert.ok(s.date>=data.start&&s.date<=data.end);assert.equal(M.dateKey(M.parseDate(s.date)),s.date);assert.match(s.time,/^(?:[01]\d|2[0-3]):[0-5]\d$/);const key=s.date+'T'+s.time;assert.ok(!seen.has(key),`Duplicate ${p.id} ${key}`);seen.add(key)}}
 for(const g of M.groupSessions(all)){assert.equal(g.times.length,all.filter(s=>s.production.id===g.production.id&&s.date===g.date).length)}
-assert.equal(M.sessions(data,{query:'愛就愛吧'}).length,10);assert.equal(M.sessions(data,{query:'Love Any Way'}).length,10);assert.equal(M.sessions(data,{query:'愛就愛吧'}).filter(s=>s.date==='2026-10-25'&&s.time==='12:00').length,0);
+assert.equal(M.sessions(data,{query:'愛就愛吧'}).length,11);assert.equal(M.sessions(data,{query:'Love Any Way'}).length,11);assert.equal(M.sessions(data,{query:'愛就愛吧'}).filter(s=>s.date==='2026-10-25'&&s.time==='12:00').length,0);
 
 assert.equal(M.defaultCity,'臺北市');
 const writeMusical=M.sessions(data,{query:'大家都怎麼做音樂劇'});
@@ -20,10 +20,17 @@ const footer=fs.readFileSync('dist/index.html','utf8').split('<footer>')[1].spli
 for(const url of ['https://github.com/benchen216','https://www.instagram.com/benchen216/']){assert.ok(footer.includes(`href="${url}" target="_blank" rel="noopener noreferrer"`),'Creator links must use exact approved destinations with safe new-tab attributes');}
 assert.match(footer,/aria-label="創作者連結"/);
 console.log(`PASS: ${all.length} verified sessions; ${new Set(data.productions.map(p=>p.productionId)).size} works; required data, dates, unique sessions, region/city filters, timezone, month grid and grouping checks.`);
-assert.equal(all.length,186);assert.equal(new Set(data.productions.map(p=>p.productionId)).size,35);
+assert.equal(all.length,219);assert.equal(new Set(data.productions.map(p=>p.productionId)).size,48);
 assert.equal(M.sessions(data,{query:'Do Re Mi'}).length,12);assert.ok(M.sessions(data,{query:'Do Re Mi'}).every(s=>M.performanceFormat(s.production)==='other'));
 assert.equal(M.sessions(data,{city:'宜蘭縣'}).length,2);assert.equal(M.cityRegions['宜蘭縣'],'north');
 for(const title of ['找死俱樂部','On Air','暗戀對象加入了邪教該怎麼辦','刻在你心底的名字','反攻！反攻！下一位偉人請就位'])assert.ok(M.sessions(data,{query:title}).every(s=>M.performanceFormat(s.production)==='reading'));
-assert.equal(M.sessions(data,{query:'烏秋'}).length,1);assert.equal(M.sessions(data,{query:'烏秋'})[0].date,'2027-01-22');
+assert.equal(M.sessions(data,{query:'烏秋'}).length,8);assert.equal(M.sessions(data,{query:'烏秋'})[0].date,'2027-01-22');
 assert.equal(M.sessions(data,{query:'海象莫雷',city:'臺中市'}).length,4);
 assert.equal(M.sessions(data,{query:'轟吧'}).some(s=>s.date==='2026-10-25'&&s.time==='10:30'),false);
+
+// November 1 official additions and postponement regression checks.
+assert.equal(M.sessions(data,{query:"Crash",city:"臺北市"}).some(s=>s.date==="2026-10-24"),false);
+assert.ok(M.sessions(data,{query:"Crash",city:"臺北市"}).some(s=>s.date==="2026-11-01"&&s.time==="19:30"));
+assert.equal(M.sessions(data,{query:"富都青年",format:"reading"}).length,4);
+assert.equal(M.sessions(data,{query:"海角七號"}).find(s=>s.date==="2026-11-08").time,"14:00");
+const cross=new Set();for(const s of all){const k=[s.production.productionId,s.production.city,s.production.venue,s.date,s.time].join("|");assert.ok(!cross.has(k),k);cross.add(k);}
