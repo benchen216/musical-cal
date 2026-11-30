@@ -20,7 +20,7 @@ const footer=fs.readFileSync('dist/index.html','utf8').split('<footer>')[1].spli
 for(const url of ['https://github.com/benchen216','https://www.instagram.com/benchen216/']){assert.ok(footer.includes(`href="${url}" target="_blank" rel="noopener noreferrer"`),'Creator links must use exact approved destinations with safe new-tab attributes');}
 assert.match(footer,/aria-label="創作者連結"/);
 console.log(`PASS: ${all.length} verified sessions; ${new Set(data.productions.map(p=>p.productionId)).size} works; required data, dates, unique sessions, region/city filters, timezone, month grid and grouping checks.`);
-assert.equal(all.length,219);assert.equal(new Set(data.productions.map(p=>p.productionId)).size,48);
+assert.equal(all.length,232);assert.equal(new Set(data.productions.map(p=>p.productionId)).size,52);
 assert.equal(M.sessions(data,{query:'Do Re Mi'}).length,12);assert.ok(M.sessions(data,{query:'Do Re Mi'}).every(s=>M.performanceFormat(s.production)==='other'));
 assert.equal(M.sessions(data,{city:'宜蘭縣'}).length,2);assert.equal(M.cityRegions['宜蘭縣'],'north');
 for(const title of ['找死俱樂部','On Air','暗戀對象加入了邪教該怎麼辦','刻在你心底的名字','反攻！反攻！下一位偉人請就位'])assert.ok(M.sessions(data,{query:title}).every(s=>M.performanceFormat(s.production)==='reading'));
@@ -34,3 +34,12 @@ assert.ok(M.sessions(data,{query:"Crash",city:"臺北市"}).some(s=>s.date==="20
 assert.equal(M.sessions(data,{query:"富都青年",format:"reading"}).length,4);
 assert.equal(M.sessions(data,{query:"海角七號"}).find(s=>s.date==="2026-11-08").time,"14:00");
 const cross=new Set();for(const s of all){const k=[s.production.productionId,s.production.city,s.production.venue,s.date,s.time].join("|");assert.ok(!cross.has(k),k);cross.add(k);}
+
+// December 1: verify new runs, geographic filters and February coverage.
+assert.equal(data.end,'2027-02-28');
+assert.equal(M.sessions(data,{query:'Annie',city:'臺北市'}).length,1);
+assert.equal(M.sessions(data,{query:'恐龍復活了',city:'臺北市'}).length,3);
+assert.equal(M.sessions(data,{query:'部落英雄',city:'臺中市'}).length,2);
+assert.equal(M.sessions(data,{query:'重生',city:'嘉義縣'}).length,1);
+assert.equal(M.sessions(data,{query:'海底歷險記',city:'高雄市'}).length,2);
+assert.equal(M.sessions(data,{query:'海底歷險記'}).length,6);

@@ -1282,5 +1282,190 @@ window.STAGE_TICKETS = {
       }
     ],
     "notes": "票價：500元。即時餘票未核。本次為全本音樂劇，非2023讀劇；官方文字85分鐘無中場，與JSON-LD結束時間推算120分鐘不一致，未填結束時間。建議6歲以上。"
+  },
+  "annie-2026-am-junior": {
+    "saleStatusText": "已有官方售票頁",
+    "onSaleAt": null,
+    "onSaleText": "一般開賣時刻未核實；以官方售票頁為準。",
+    "earlyBird": [],
+    "bookingUrl": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q02B5NQD",
+    "checkedAt": "2026-12-01",
+    "sources": [
+      {
+        "label": "TixFun 主辦售票公告",
+        "url": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q02B5NQD"
+      }
+    ],
+    "notes": "未核得可列出的限時早鳥方案；不代表即時有票。"
+  },
+  "taru-2027-taipei": {
+    "saleStatusText": "已有官方售票頁",
+    "onSaleAt": null,
+    "onSaleText": "一般開賣時刻未核實；以官方售票頁為準。",
+    "earlyBird": [],
+    "bookingUrl": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q02B163P",
+    "checkedAt": "2026-12-01",
+    "sources": [
+      {
+        "label": "臺北表演藝術中心",
+        "url": "https://tpac.org.taipei/program/2107"
+      },
+      {
+        "label": "官方售票與折扣",
+        "url": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q02B163P"
+      }
+    ],
+    "notes": "未核得可列出的限時早鳥方案；不代表即時有票。"
+  },
+  "tribal-heroes-2027-taichung": {
+    "saleStatusText": "已有官方售票頁",
+    "onSaleAt": null,
+    "onSaleText": "一般開賣時刻未核實；以官方售票頁為準。",
+    "earlyBird": [],
+    "bookingUrl": "https://www.opentix.life/event/2099712528911405057",
+    "checkedAt": "2026-12-01",
+    "sources": [
+      {
+        "label": "臺中國家歌劇院",
+        "url": "https://www.npac-ntt.org/program/events/c-cqzTyN0EFrW"
+      },
+      {
+        "label": "官方售票與折扣",
+        "url": "https://www.opentix.life/event/2099712528911405057"
+      }
+    ],
+    "notes": "官方公布指定場館會員9折、65歲以上長者5折、同場30張以上團體8折；這些不是早鳥。即時票況未查。"
+  },
+  "rebirth-2027-chiayi": {
+    "saleStatusText": "已有官方售票頁",
+    "onSaleAt": null,
+    "onSaleText": "一般開賣時刻未核實；以官方售票頁為準。",
+    "earlyBird": [
+      {
+        "label": "早鳥",
+        "window": "2026/11/30（含）前；起始與截止時分未核",
+        "discount": "8折",
+        "conditions": "不與其他優惠併用。",
+        "status": "expired",
+        "endsOn": "2026-11-30"
+      }
+    ],
+    "bookingUrl": "https://www.opentix.life/event/2117448495120871425",
+    "checkedAt": "2026-12-01",
+    "sources": [
+      {
+        "label": "OPENTIX 主辦售票公告",
+        "url": "https://www.opentix.life/event/2117448495120871425"
+      }
+    ],
+    "notes": "早鳥已結束；不與其他折扣併用。"
+  },
+  "franz-2027-taipei": {
+    "saleStatusText": "已有官方售票頁",
+    "onSaleAt": null,
+    "onSaleText": "一般開賣時刻未核實；以官方售票頁為準。",
+    "earlyBird": [
+      {
+        "label": "TAIA會員單張早鳥",
+        "window": "2026/11/15（含）前；起始與截止時分未核",
+        "discount": "88折",
+        "conditions": "須為TAIA會員，適用1,300元以上票券，不含5,000元贊助券；優惠不能併用。",
+        "status": "expired",
+        "endsOn": "2026-11-15"
+      },
+      {
+        "label": "TAIA會員四人早鳥",
+        "window": "2026/11/15（含）前；起始與截止時分未核",
+        "discount": "85折",
+        "conditions": "須為TAIA會員，適用1,300元以上票券，不含5,000元贊助券；贈限定著色本，優惠不能併用。",
+        "status": "expired",
+        "endsOn": "2026-11-15"
+      }
+    ],
+    "bookingUrl": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q029URMF",
+    "checkedAt": "2026-12-01",
+    "sources": [
+      {
+        "label": "法蘭茲與朋友們主辦公告",
+        "url": "https://www.taf.org.tw/news-20261130.html"
+      },
+      {
+        "label": "官方售票與折扣",
+        "url": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q029URMF"
+      }
+    ],
+    "notes": "早鳥結束後仍有不同的會員優惠；會員資格與即時票況以購票頁為準。"
+  },
+  "franz-2027-taoyuan": {
+    "saleStatusText": "已有官方售票頁",
+    "onSaleAt": null,
+    "onSaleText": "一般開賣時刻未核實；以官方售票頁為準。",
+    "earlyBird": [
+      {
+        "label": "TAIA會員單張早鳥",
+        "window": "2026/12/31（含）前；起始與截止時分未核",
+        "discount": "88折",
+        "conditions": "須為TAIA會員，適用1,300元以上票券，不含5,000元贊助券；優惠不能併用。",
+        "status": "current",
+        "endsOn": "2026-12-31"
+      },
+      {
+        "label": "TAIA會員四人早鳥",
+        "window": "2026/12/31（含）前；起始與截止時分未核",
+        "discount": "85折",
+        "conditions": "須為TAIA會員，適用1,300元以上票券，不含5,000元贊助券；贈限定著色本，優惠不能併用。",
+        "status": "current",
+        "endsOn": "2026-12-31"
+      }
+    ],
+    "bookingUrl": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q029URMF",
+    "checkedAt": "2026-12-01",
+    "sources": [
+      {
+        "label": "法蘭茲與朋友們主辦公告",
+        "url": "https://www.taf.org.tw/news-20261130.html"
+      },
+      {
+        "label": "官方售票與折扣",
+        "url": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q029URMF"
+      }
+    ],
+    "notes": "早鳥結束後仍有不同的會員優惠；會員資格與即時票況以購票頁為準。"
+  },
+  "franz-2027-kaohsiung": {
+    "saleStatusText": "已有官方售票頁",
+    "onSaleAt": null,
+    "onSaleText": "一般開賣時刻未核實；以官方售票頁為準。",
+    "earlyBird": [
+      {
+        "label": "TAIA會員單張早鳥",
+        "window": "2027/01/17（含）前；起始與截止時分未核",
+        "discount": "88折",
+        "conditions": "須為TAIA會員，適用1,300元以上票券，不含5,000元贊助券；優惠不能併用。",
+        "status": "current",
+        "endsOn": "2027-01-17"
+      },
+      {
+        "label": "TAIA會員四人早鳥",
+        "window": "2027/01/17（含）前；起始與截止時分未核",
+        "discount": "85折",
+        "conditions": "須為TAIA會員，適用1,300元以上票券，不含5,000元贊助券；贈限定著色本，優惠不能併用。",
+        "status": "current",
+        "endsOn": "2027-01-17"
+      }
+    ],
+    "bookingUrl": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q029URMF",
+    "checkedAt": "2026-12-01",
+    "sources": [
+      {
+        "label": "衛武營",
+        "url": "https://www.npac-weiwuying.org/programs/6acee944869757000895feb0"
+      },
+      {
+        "label": "官方售票與折扣",
+        "url": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q029URMF"
+      }
+    ],
+    "notes": "早鳥結束後仍有不同的會員優惠；會員資格與即時票況以購票頁為準。"
   }
 };

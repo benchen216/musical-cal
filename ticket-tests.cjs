@@ -21,3 +21,10 @@ const month=el('month-index').buttons.find(b=>b.dataset.month==='2026-11');month
 assert.equal(el('programme-start').value,'2026-11-01');
 assert.equal(el('month-index').buttons.find(b=>b.dataset.month==='2026-11').focused,true,'Month control must regain focus after rerender');
 console.log('PASS: important admission/weather notices remain visible and activated month retains keyboard focus.');
+
+const at=(day)=>new Date(day+'T12:00:00+08:00');
+assert.equal(M.offerState(tickets['rebirth-2027-chiayi'].earlyBird[0],at('2026-12-01')),'expired');
+assert.equal(M.offerState(tickets['franz-2027-taoyuan'].earlyBird[0],at('2026-12-31')),'current');
+assert.equal(M.offerState(tickets['franz-2027-taoyuan'].earlyBird[0],at('2027-01-01')),'expired');
+assert.equal(M.offerState(tickets['franz-2027-kaohsiung'].earlyBird[1],at('2027-01-17')),'current');
+assert.equal(M.offerState(tickets['franz-2027-kaohsiung'].earlyBird[1],at('2027-01-18')),'expired');

@@ -1,7 +1,7 @@
 window.STAGE_DATA = {
-  "checkedAt": "2026-11-01",
+  "checkedAt": "2026-12-01",
   "start": "2026-10-22",
-  "end": "2027-01-31",
+  "end": "2027-02-28",
   "productions": [
     {
       "id": "home-run-2026-0",
@@ -2096,6 +2096,184 @@ window.STAGE_DATA = {
       ],
       "unknowns": [
         "即時餘票未核"
+      ]
+    },
+    {
+      "id": "annie-2026-am-junior",
+      "productionId": "annie-2026-am-junior",
+      "title": "Annie",
+      "subtitle": "AM Junior《Annie》音樂劇",
+      "category": "親子音樂劇",
+      "summary": "孤兒安妮在聖誕假期離開孤兒院，走進華寶先生的生活；此為 AM Junior 版本。",
+      "ticketUrl": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q02B5NQD",
+      "sourceUrl": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q02B5NQD",
+      "sourceName": "TixFun 主辦售票公告",
+      "city": "臺北市",
+      "region": "north",
+      "venue": "臺北市立兒童新樂園 2F D.D.Box 劇場",
+      "checkedAt": "2026-12-01",
+      "notes": "",
+      "sessions": [
+        {
+          "date": "2026-12-25",
+          "time": "14:30"
+        }
+      ]
+    },
+    {
+      "id": "taru-2027-taipei",
+      "productionId": "taru-2026",
+      "title": "Musical TARU！恐龍復活了！",
+      "subtitle": "AM創意2027《Musical TARU！恐龍復活了！》",
+      "category": "家庭音樂劇",
+      "summary": "博物館在月全蝕之夜迎來復活的展品；這是首部作品的臺北檔期，不是《勇闖神秘島》續集。",
+      "ticketUrl": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q02B163P",
+      "sourceUrl": "https://tpac.org.taipei/program/2107",
+      "sourceName": "臺北表演藝術中心",
+      "city": "臺北市",
+      "region": "north",
+      "venue": "臺北表演藝術中心 大劇院",
+      "checkedAt": "2026-12-01",
+      "notes": "",
+      "sessions": [
+        {
+          "date": "2027-01-16",
+          "time": "10:30"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "15:00"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "15:00"
+        }
+      ]
+    },
+    {
+      "id": "tribal-heroes-2027-taichung",
+      "productionId": "tribal-heroes-2027",
+      "title": "部落英雄 大冒險2.0",
+      "subtitle": "親子公益音樂劇《部落英雄 大冒險2.0》",
+      "category": "親子音樂劇",
+      "summary": "一家人從現代回到史前臺灣，以現場音樂與原創歌曲走過不同時代與文化。",
+      "ticketUrl": "https://www.opentix.life/event/2099712528911405057",
+      "sourceUrl": "https://www.npac-ntt.org/program/events/c-cqzTyN0EFrW",
+      "sourceName": "臺中國家歌劇院",
+      "city": "臺中市",
+      "region": "central",
+      "venue": "臺中國家歌劇院 中劇院",
+      "checkedAt": "2026-12-01",
+      "notes": "兩場演出同步錄影。",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "time": "19:00"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "14:30"
+        }
+      ]
+    },
+    {
+      "id": "rebirth-2027-chiayi",
+      "productionId": "rebirth-2027",
+      "title": "重生",
+      "subtitle": "三昧堂《重生》布袋戲音樂劇",
+      "category": "布袋戲音樂劇",
+      "summary": "公孫長歌失蹤後，司馬藏雪為追查真相走進兩忘居；木偶演出與音樂劇敘事交織。",
+      "ticketUrl": "https://www.opentix.life/event/2117448495120871425",
+      "sourceUrl": "https://www.opentix.life/event/2117448495120871425",
+      "sourceName": "OPENTIX 主辦售票公告",
+      "city": "嘉義縣",
+      "region": "south",
+      "venue": "嘉義縣表演藝術中心 實驗劇場",
+      "checkedAt": "2026-12-01",
+      "notes": "13:30 開放入場，場次同步錄影。",
+      "sessions": [
+        {
+          "date": "2027-01-10",
+          "time": "14:00"
+        }
+      ]
+    },
+    {
+      "id": "franz-2027-taipei",
+      "productionId": "franz-2027",
+      "title": "海底歷險記",
+      "subtitle": "法蘭茲與朋友們《海底歷險記》",
+      "category": "親子沉浸式歌舞劇",
+      "summary": "小博士法蘭茲和新朋友潛入海底追查海水變色的原因；結合動畫、人偶與歌舞。",
+      "ticketUrl": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q029URMF",
+      "sourceUrl": "https://www.taf.org.tw/news-20261130.html",
+      "sourceName": "法蘭茲與朋友們主辦公告",
+      "city": "臺北市",
+      "region": "north",
+      "venue": "臺灣戲曲中心 大表演廳",
+      "checkedAt": "2026-12-01",
+      "notes": "官方標示親子沉浸式歌舞劇，建議3歲以上。",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "time": "14:45"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "14:45"
+        }
+      ]
+    },
+    {
+      "id": "franz-2027-taoyuan",
+      "productionId": "franz-2027",
+      "title": "海底歷險記",
+      "subtitle": "法蘭茲與朋友們《海底歷險記》",
+      "category": "親子沉浸式歌舞劇",
+      "summary": "小博士法蘭茲和新朋友潛入海底追查海水變色的原因；結合動畫、人偶與歌舞。",
+      "ticketUrl": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q029URMF",
+      "sourceUrl": "https://www.taf.org.tw/news-20261130.html",
+      "sourceName": "法蘭茲與朋友們主辦公告",
+      "city": "桃園市",
+      "region": "north",
+      "venue": "桃園展演中心 展演廳",
+      "checkedAt": "2026-12-01",
+      "notes": "官方標示親子沉浸式歌舞劇，建議3歲以上。",
+      "sessions": [
+        {
+          "date": "2027-02-13",
+          "time": "14:45"
+        },
+        {
+          "date": "2027-02-14",
+          "time": "14:45"
+        }
+      ]
+    },
+    {
+      "id": "franz-2027-kaohsiung",
+      "productionId": "franz-2027",
+      "title": "海底歷險記",
+      "subtitle": "法蘭茲與朋友們《海底歷險記》",
+      "category": "親子沉浸式歌舞劇",
+      "summary": "小博士法蘭茲和新朋友潛入海底追查海水變色的原因；結合動畫、人偶與歌舞。",
+      "ticketUrl": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q029URMF",
+      "sourceUrl": "https://www.npac-weiwuying.org/programs/6acee944869757000895feb0",
+      "sourceName": "衛武營",
+      "city": "高雄市",
+      "region": "south",
+      "venue": "衛武營國家藝術文化中心 歌劇院",
+      "checkedAt": "2026-12-01",
+      "notes": "官方標示親子沉浸式歌舞劇，建議3歲以上。",
+      "sessions": [
+        {
+          "date": "2027-02-27",
+          "time": "14:45"
+        },
+        {
+          "date": "2027-02-28",
+          "time": "14:45"
+        }
       ]
     }
   ]
